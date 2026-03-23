@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="D:/CodeDonor/WebApi/Feb 2026/CountryApi/Application/Application.csproj" />
+  <Project Path="D:/CodeDonor/WebApi/Feb 2026/CountryApi/Domain/Domain.csproj" />
+  <Project Path="D:/CodeDonor/WebApi/Feb 2026/CountryApi/Infrastructure/Infrastructure.csproj" />
+  <Project Path="WebApplication1/WebApplication1.csproj" Id="64c17d8e-d7ef-4043-af43-2446b354b9f0" />
+</Solution>
